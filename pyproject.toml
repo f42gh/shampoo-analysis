@@ -1,0 +1,21 @@
+[project]
+name = "shan-tre"
+version = "0.1.0"
+description = "Shampoo ingredient analysis scripts"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib",
+    "pandas",
+    "seaborn",
+]
+
+[project.scripts]
+shan-tre = "main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = false
